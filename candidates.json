@@ -1,0 +1,116 @@
+[
+  {
+    "id": "Sample_FreshGrad_01",
+    "education": {
+      "degree": "BDS",
+      "major": "Dentistry",
+      "gpa": 3.8,
+      "subjects": ["anatomy", "physiology", "biochemistry", "pathology", "pharmacology", "community medicine", "oral medicine", "dental surgery"]
+    },
+    "experience": [
+      {
+        "role": "Student",
+        "organization": "College",
+        "duration_years": 0.0,
+        "description": "Fresh graduate, 0 years experience."
+      }
+    ],
+    "strengths": ["Judgment", "Leadership", "Perspective", "Honesty", "Social Intelligence"],
+    "sop": "wants to transition from clinical to administrative leadership; interested in organizational leadership and quality improvement at a large healthcare organization."
+  },
+  {
+    "id": "Sample_MPH_Community_01",
+    "education": {
+      "degree": "BA",
+      "major": "Sociology",
+      "gpa": 3.5,
+      "subjects": ["sociology", "community development", "social research methods", "health & society", "cultural anthropology", "gender studies"]
+    },
+    "experience": [
+      {
+        "role": "Community Outreach Coordinator",
+        "organization": "Rural health NGO",
+        "duration_years": 1.0,
+        "description": "1 year as Community Outreach Coordinator at a rural health NGO."
+      }
+    ],
+    "strengths": ["Kindness", "Social Intelligence", "Teamwork", "Fairness", "Perspective"],
+    "sop": "wants to design community health programs addressing social determinants; long-term goal to lead health equity programs at a state health department."
+  },
+  {
+    "id": "Sample_MBA_Finance_01",
+    "education": {
+      "degree": "BCom",
+      "major": "Accounting & Finance",
+      "gpa": 3.7,
+      "subjects": ["financial accounting", "corporate finance", "cost accounting", "business law", "economics", "taxation", "auditing"]
+    },
+    "experience": [
+      {
+        "role": "Senior Associate, Healthcare Audit",
+        "organization": "Deloitte India",
+        "duration_years": 3.0,
+        "description": "3 years as Senior Associate, Healthcare Audit at Deloitte India. CPA US Candidate."
+      }
+    ],
+    "strengths": ["Judgment", "Prudence", "Honesty", "Perseverance", "Self-Regulation"],
+    "sop": "wants to move into healthcare CFO track; interested in revenue cycle optimization, payer contracting, and capital allocation."
+  },
+  {
+    "id": "Sample_MSHI_Tech_01",
+    "education": {
+      "degree": "BTech",
+      "major": "Computer Science",
+      "gpa": 3.6,
+      "subjects": ["data structures", "algorithms", "database systems", "Python", "Java", "machine learning", "cloud computing"]
+    },
+    "experience": [
+      {
+        "role": "Software Developer",
+        "organization": "Health-tech startup",
+        "duration_years": 2.0,
+        "description": "EHR integration. AWS Cloud Practitioner certified."
+      }
+    ],
+    "strengths": ["Curiosity", "Judgment", "Love of Learning", "Creativity", "Perseverance"],
+    "sop": "wants to bridge clinical workflows with technology; interested in EHR optimization, FHIR interoperability, and clinical decision support; long-term goal: Director of Health Informatics."
+  },
+  {
+    "id": "Sample_MHA_LTC_01",
+    "education": {
+      "degree": "BSc",
+      "major": "Nursing",
+      "gpa": 3.8,
+      "subjects": ["anatomy", "physiology", "geriatric nursing", "community health nursing", "mental health nursing", "pharmacology", "nursing administration"]
+    },
+    "experience": [
+      {
+        "role": "Nurse",
+        "organization": "Apollo Hospitals",
+        "duration_years": 4.0,
+        "description": "4 years clinical experience: 2 years general ward, 2 years geriatric unit."
+      }
+    ],
+    "strengths": ["Kindness", "Perspective", "Leadership", "Teamwork", "Gratitude"],
+    "sop": "wants to move from bedside nursing into managing long-term care facilities; interested in memory care program design and quality improvement for aging populations."
+  },
+  {
+    "id": "Sample_MPH_Policy_01",
+    "education": {
+      "degree": "BA",
+      "major": "Political Science",
+      "gpa": 3.4,
+      "subjects": ["Indian politics", "public policy", "constitutional law", "international relations", "political philosophy", "public administration"]
+    },
+    "experience": [
+      {
+        "role": "Intern",
+        "organization": "Health policy think tank",
+        "duration_years": 0.25,
+        "description": "Fresh graduate; 3-month internship at a health policy think tank."
+      }
+    ],
+    "strengths": ["Leadership", "Perspective", "Judgment", "Social Intelligence", "Fairness"],
+    "sop": "passionate about using policy levers to improve healthcare access; inspired by Ayushman Bharat scheme; wants to work in government health policy or advocacy; long-term goal: shape national health legislation."
+  }
+]

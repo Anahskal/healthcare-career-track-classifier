@@ -1,0 +1,122 @@
+{
+  "Sample_FreshGrad_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Healthcare Administration, Operations, Quality & Risk",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, and stated SOP goals."
+      },
+      {
+        "track_name": "Life Sciences, Clinical Research & Regulatory Management",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      },
+      {
+        "track_name": "Environmental, Occupational & Climate Health",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MPH",
+      "rationale": "Based on your synthesized profile, pursuing a Master of Public Health offers the best strategic pathway."
+    }
+  },
+  "Sample_MPH_Community_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Public, Community & Global Health Programs",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Behavioral Health & Human Services Management",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Healthcare Administration, Operations, Quality & Risk",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MPH",
+      "rationale": "Based on your synthesized profile, pursuing a Master of Public Health offers the best strategic pathway."
+    }
+  },
+  "Sample_MBA_Finance_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Healthcare Finance, Payer Strategy & Value-Based Care",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Healthcare Consulting & Advisory",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, and professional experience."
+      },
+      {
+        "track_name": "Healthcare Administration, Operations, Quality & Risk",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MBA-HC",
+      "rationale": "Based on your synthesized profile, pursuing a MBA with Healthcare Concentration offers the best strategic pathway."
+    }
+  },
+  "Sample_MSHI_Tech_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Digital Health, Informatics & Data Governance",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Population Health Analytics, Epidemiology & Outcomes Research",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, and professional experience."
+      },
+      {
+        "track_name": "Healthcare Entrepreneurship, Product & Innovation",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, and professional experience."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MSHI",
+      "rationale": "Based on your synthesized profile, pursuing a Master of Science in Health Informatics offers the best strategic pathway."
+    }
+  },
+  "Sample_MHA_LTC_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Healthcare Administration, Operations, Quality & Risk",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Life Sciences, Clinical Research & Regulatory Management",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, and professional experience."
+      },
+      {
+        "track_name": "Behavioral Health & Human Services Management",
+        "rationale": "This recommendation is driven significantly by your stated SOP goals."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MHA",
+      "rationale": "Based on your synthesized profile, pursuing a Master of Health Administration offers the best strategic pathway."
+    }
+  },
+  "Sample_MPH_Policy_01": {
+    "top_career_tracks": [
+      {
+        "track_name": "Health Policy, Economics & Advocacy",
+        "rationale": "This recommendation is driven by strong alignment across your academic background, stated SOP goals, and professional experience."
+      },
+      {
+        "track_name": "Public, Community & Global Health Programs",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      },
+      {
+        "track_name": "Environmental, Occupational & Climate Health",
+        "rationale": "This recommendation is driven significantly by your academic background."
+      }
+    ],
+    "recommended_degree": {
+      "degree": "MPH",
+      "rationale": "Based on your synthesized profile, pursuing a Master of Public Health offers the best strategic pathway."
+    }
+  }
+}
